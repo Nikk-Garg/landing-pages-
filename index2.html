@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<style>
+			body {
+				margin: 0;
+				padding: 0;
+				background: linear-gradient(
+					to right,
+					rgba(190, 190, 4, 0.779),
+					rgba(255, 255, 0, 0.757)
+				);
+				font-family: Arial, Helvetica, sans-serif;
+				background-size: cover;
+			}
+
+			.header {
+				width: 98%;
+				padding: 15px;
+				background: rgba(192, 149, 6, 0.539);
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				height: 8vh;
+				border-bottom-left-radius: 40px;
+				border-bottom-right-radius: 40px;
+			}
+			.logo {
+				height: 100%;
+				width: 20%;
+				margin-top: 40px;
+			}
+			.nav {
+				height: 100%;
+				width: 40%;
+				display: flex;
+				align-items: center;
+			}
+			li {
+				list-style: none;
+                position: relative;
+				margin-right: 40px;
+			}
+
+            .nav li::before{
+                content: '';
+                height:14px;
+                position: absolute;
+                left: 20px;
+                width:100%;
+                color: blue;
+                cursor: pointer;
+                transition: all 2s linear;
+                transform: translateX(-50%);
+            }
+
+            a{
+                text-decoration: none ;
+                color: black;
+            }
+
+            .nav li:hover::before{
+                color: blue;
+                border-bottom: 2px solid blue;
+                transform: translateX(-24%);
+            }
+
+			.search {
+				padding: 10px;
+				width: 20vw;
+				border-radius: 20px;
+				text-align: center;
+			}
+
+			.content {
+				display: flex;
+				justify-content: space-between;
+			}
+			.heading {
+				font-size: 4rem;
+				margin-top: 10%;
+				margin-left: 70px;
+			}
+			img {
+				height: 85vh;
+				width: 80vw;
+			}
+
+			button {
+				width: 10vw;
+				height: 5vh;
+				border: none;
+				border-radius: 20px;
+			}
+
+			.shop,
+			.search {
+				background: rgb(227, 227, 227);
+			}
+		
+			@media (max-width: 786px) {
+				.header {
+					height: auto;
+					flex-direction: column;
+					width: 98%;
+					padding: 20px;
+					gap: 50px;
+					flex-wrap: wrap;
+				}
+
+				.nav {
+					flex-direction: column;
+					gap: 30px;
+					width: 100%;
+				}
+
+				.content {
+					flex-direction: column;
+					width: 100%;
+					flex-wrap: wrap;
+				}
+
+				img {
+					width: 100%;
+					height: auto;
+				}
+
+				.heading {
+					display: flex;
+					flex-direction: column;
+					gap: 20px;
+					width: auto;
+					flex-wrap: wrap;
+				}
+
+				.button {
+					gap: 20px;
+					display: flex;
+					flex-direction: column;
+					flex-wrap: wrap;
+				}
+				.buy,
+				.shop {
+					padding: 20px;
+					height: 100%;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<div class="first-box">
+			<div class="header">
+				<div class="logo"><b> &star; Westmire Wired</b></div>
+
+				<div class="nav">
+					<li><a href="#">HOME</a></li>
+					<li>About</li>
+					<li>Services</li>
+					<li>Contact Us</li>
+				</div>
+
+				<div class="search">Search here</div>
+			</div>
+
+			<div class="content">
+				<div class="heading">
+					The Westmire<br />
+					<b>A56 Headset</b>
+					<div class="button">
+						<button class="buy"><b>Buy Now</b></button>
+						<button class="shop">Shop AI</button>
+					</div>
+				</div>
+				
+				<img src="photo-1505740420928-5e560c06d30e-removebg-preview.png" />
+			</div>
+		</div>
+	</body>
+</html>
